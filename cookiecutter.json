@@ -1,0 +1,12 @@
+{
+  "project_name": "My Python Project",
+  "project_slug": "{{ cookiecutter.project_name | lower | replace(' ', '_') | replace('-', '_') }}",
+  "project_description": "A Python project with quality gates",
+  "author_name": "Matthew Martin",
+  "author_email": "matthewdeanmartin@gmail.com",
+  "github_username": "matthewdeanmartin",
+  "github_repo": "{{ cookiecutter.project_slug }}",
+  "version": "0.1.0",
+  "python_requires": ">=3.11",
+  "readthedocs_slug": "{{ cookiecutter.project_slug | replace('_', '-') }}"
+}

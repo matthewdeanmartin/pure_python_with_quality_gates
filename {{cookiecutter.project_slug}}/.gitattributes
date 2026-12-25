@@ -1,0 +1,2 @@
+# LF everywhere: CRLF breaks the shell scripts and Makefile.
+* text=auto eol=lf
