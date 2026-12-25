@@ -28,7 +28,7 @@ homepage = "https://github.com/{{ cookiecutter.github_username }}/{{ cookiecutte
 issues = "https://github.com/{{ cookiecutter.github_username }}/{{ cookiecutter.github_repo }}/issues/"
 
 [project.scripts]
-{{ cookiecutter.project_slug }} = "{{ cookiecutter.project_slug }}.cli:main"
+"{{ cookiecutter.project_slug }}" = "{{ cookiecutter.project_slug }}.cli:main"
 
 [build-system]
 requires = ["hatchling>=1.27.0"]
